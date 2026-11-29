@@ -3,6 +3,7 @@ kind: Deployment
 metadata:
   name: picmap
 spec:
+  revisionHistoryLimit: 2
   replicas: 1                       # SQLite + photos on one disk = exactly one pod, never more
   strategy:
     type: Recreate                  # stop the old pod BEFORE starting the new one, so two pods never
