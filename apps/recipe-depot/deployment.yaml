@@ -28,7 +28,7 @@ spec:
         - name: recipe-depot
           # Built by GitHub Actions in the recipe-depot repo. Pinned to a commit SHA so Argo only rolls
           # out a new version when this line changes (the workflow's deploy job will bump it).
-          image: ghcr.io/hirschic/recipe-depot:b6f7f98df10746c3e50ba75e03609e3126fb6585
+          image: ghcr.io/hirschic/recipe-depot:48eaa9abc21128ded4ec85b5cccdc8ca3915c4ab
           ports:
             - containerPort: 8000
           env:
